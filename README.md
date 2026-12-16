@@ -1,4 +1,4 @@
- GUI Calculator
+# GUI Calculator
 
 GUI Calculator is a graphical user interface (GUI) calculator application built using Java and JavaFX. This project serves as a basic demonstration of a functional calculator with an intuitive interface and custom styling.
 
